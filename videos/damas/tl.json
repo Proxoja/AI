@@ -1,0 +1,847 @@
+{
+"duration": 153.19,
+"bpm": 135.25,
+"phase": 0.41,
+"lines": [
+{
+"id": "v1_0",
+"sec": "v1",
+"text": "Oppoq-oppoq kichkina Damas,",
+"start": 1.8,
+"end": 5.3,
+"words": [
+{
+"w": "Oppoq-oppoq",
+"s": 1.8
+},
+{
+"w": "kichkina",
+"s": 3.15
+},
+{
+"w": "Damas,",
+"s": 4.189
+}
+]
+},
+{
+"id": "v1_1",
+"sec": "v1",
+"text": "Ertalabdan ishga shoshar.",
+"start": 5.3,
+"end": 8.6,
+"words": [
+{
+"w": "Ertalabdan",
+"s": 5.3
+},
+{
+"w": "ishga",
+"s": 6.92
+},
+{
+"w": "shoshar.",
+"s": 7.32
+}
+]
+},
+{
+"id": "v1_2",
+"sec": "v1",
+"text": "G'ildiraklari g'ir-g'ir aylanar,",
+"start": 8.6,
+"end": 12.8,
+"words": [
+{
+"w": "G'ildiraklari",
+"s": 8.6
+},
+{
+"w": "g'ir-g'ir",
+"s": 10.21
+},
+{
+"w": "aylanar,",
+"s": 11.391
+}
+]
+},
+{
+"id": "v1_3",
+"sec": "v1",
+"text": "Ko'chalarda quvnoq yurar!",
+"start": 12.8,
+"end": 15.4,
+"words": [
+{
+"w": "Ko'chalarda",
+"s": 12.84
+},
+{
+"w": "quvnoq",
+"s": 14.22
+},
+{
+"w": "yurar!",
+"s": 14.52
+}
+]
+},
+{
+"id": "c1_4",
+"sec": "c1",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 15.4,
+"end": 20.0,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 15.4
+},
+{
+"w": "Damas,",
+"s": 16.911
+},
+{
+"w": "bip-bip!",
+"s": 18.121
+}
+]
+},
+{
+"id": "c1_5",
+"sec": "c1",
+"text": "Kichkina-yu, mehnatkash!",
+"start": 20.0,
+"end": 23.3,
+"words": [
+{
+"w": "Kichkina-yu,",
+"s": 20.0
+},
+{
+"w": "mehnatkash!",
+"s": 21.574
+}
+]
+},
+{
+"id": "c1_6",
+"sec": "c1",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 23.3,
+"end": 27.7,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 23.3
+},
+{
+"w": "Damas,",
+"s": 24.86
+},
+{
+"w": "bip-bip!",
+"s": 25.16
+}
+]
+},
+{
+"id": "c1_7",
+"sec": "c1",
+"text": "Hammaning do'sti Damas!",
+"start": 27.7,
+"end": 30.0,
+"words": [
+{
+"w": "Hammaning",
+"s": 27.7
+},
+{
+"w": "do'sti",
+"s": 28.562
+},
+{
+"w": "Damas!",
+"s": 29.189
+}
+]
+},
+{
+"id": "v2_8",
+"sec": "v2",
+"text": "Tandirdan issiq non olib,",
+"start": 31.0,
+"end": 34.0,
+"words": [
+{
+"w": "Tandirdan",
+"s": 31.0
+},
+{
+"w": "issiq",
+"s": 32.66
+},
+{
+"w": "non",
+"s": 33.38
+},
+{
+"w": "olib,",
+"s": 33.94
+}
+]
+},
+{
+"id": "v2_9",
+"sec": "v2",
+"text": "Do'konlarga eltib berar.",
+"start": 35.1,
+"end": 37.0,
+"words": [
+{
+"w": "Do'konlarga",
+"s": 35.1
+},
+{
+"w": "eltib",
+"s": 35.912
+},
+{
+"w": "berar.",
+"s": 36.349
+}
+]
+},
+{
+"id": "v2_10",
+"sec": "v2",
+"text": "Olma, uzum, qovun-tarvuz",
+"start": 37.8,
+"end": 42.1,
+"words": [
+{
+"w": "Olma,",
+"s": 37.8
+},
+{
+"w": "uzum,",
+"s": 38.789
+},
+{
+"w": "qovun-tarvuz",
+"s": 39.778
+}
+]
+},
+{
+"id": "v2_11",
+"sec": "v2",
+"text": "Bozorga ham yetkazar!",
+"start": 42.1,
+"end": 45.0,
+"words": [
+{
+"w": "Bozorga",
+"s": 42.1
+},
+{
+"w": "ham",
+"s": 43.46
+},
+{
+"w": "yetkazar!",
+"s": 44.02
+}
+]
+},
+{
+"id": "c2_12",
+"sec": "c2",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 45.8,
+"end": 49.2,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 45.8
+},
+{
+"w": "Damas,",
+"s": 46.917
+},
+{
+"w": "bip-bip!",
+"s": 47.811
+}
+]
+},
+{
+"id": "c2_13",
+"sec": "c2",
+"text": "Kichkina-yu, mehnatkash!",
+"start": 49.2,
+"end": 52.3,
+"words": [
+{
+"w": "Kichkina-yu,",
+"s": 49.2
+},
+{
+"w": "mehnatkash!",
+"s": 50.679
+}
+]
+},
+{
+"id": "c2_14",
+"sec": "c2",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 53.0,
+"end": 56.6,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 53.0
+},
+{
+"w": "Damas,",
+"s": 54.183
+},
+{
+"w": "bip-bip!",
+"s": 55.129
+}
+]
+},
+{
+"id": "c2_15",
+"sec": "c2",
+"text": "Hammaning do'sti Damas!",
+"start": 56.6,
+"end": 59.1,
+"words": [
+{
+"w": "Hammaning",
+"s": 56.64
+},
+{
+"w": "do'sti",
+"s": 57.72
+},
+{
+"w": "Damas!",
+"s": 58.48
+}
+]
+},
+{
+"id": "v3_16",
+"sec": "v3",
+"text": "Svetofor qizil yondi",
+"start": 60.0,
+"end": 63.0,
+"words": [
+{
+"w": "Svetofor",
+"s": 60.0
+},
+{
+"w": "qizil",
+"s": 61.5
+},
+{
+"w": "yondi",
+"s": 62.28
+}
+]
+},
+{
+"id": "v3_17",
+"sec": "v3",
+"text": "To'xta, Damas, shoshmagin!",
+"start": 63.6,
+"end": 66.0,
+"words": [
+{
+"w": "To'xta,",
+"s": 63.6
+},
+{
+"w": "Damas,",
+"s": 65.04
+},
+{
+"w": "shoshmagin!",
+"s": 65.88
+}
+]
+},
+{
+"id": "v3_18",
+"sec": "v3",
+"text": "Sariq yondi tayyorlan,",
+"start": 66.7,
+"end": 70.0,
+"words": [
+{
+"w": "Sariq",
+"s": 66.72
+},
+{
+"w": "yondi",
+"s": 68.2
+},
+{
+"w": "tayyorlan,",
+"s": 68.62
+}
+]
+},
+{
+"id": "v3_19",
+"sec": "v3",
+"text": "Yashil yondi yo'lga tush!",
+"start": 70.7,
+"end": 74.5,
+"words": [
+{
+"w": "Yashil",
+"s": 70.7
+},
+{
+"w": "yondi",
+"s": 71.84
+},
+{
+"w": "yo'lga",
+"s": 72.38
+},
+{
+"w": "tush!",
+"s": 72.66
+}
+]
+},
+{
+"id": "v4_20",
+"sec": "v4",
+"text": "Bir, ikki, uch, to'rt, besh",
+"start": 75.0,
+"end": 78.2,
+"words": [
+{
+"w": "Bir,",
+"s": 75.0
+},
+{
+"w": "ikki,",
+"s": 75.535
+},
+{
+"w": "uch,",
+"s": 76.16
+},
+{
+"w": "to'rt,",
+"s": 76.695
+},
+{
+"w": "besh",
+"s": 77.409
+}
+]
+},
+{
+"id": "v4_21",
+"sec": "v4",
+"text": "Besh yo'lovchi o'tirdi.",
+"start": 78.2,
+"end": 81.2,
+"words": [
+{
+"w": "Besh",
+"s": 78.2
+},
+{
+"w": "yo'lovchi",
+"s": 78.813
+},
+{
+"w": "o'tirdi.",
+"s": 79.938
+}
+]
+},
+{
+"id": "v4_22",
+"sec": "v4",
+"text": "Kamarlarni taqdingizmi?",
+"start": 82.0,
+"end": 85.1,
+"words": [
+{
+"w": "Kamarlarni",
+"s": 82.0
+},
+{
+"w": "taqdingizmi?",
+"s": 83.316
+}
+]
+},
+{
+"id": "v4_23",
+"sec": "v4",
+"text": "Unda, Damas, haydadik!",
+"start": 85.1,
+"end": 87.6,
+"words": [
+{
+"w": "Unda,",
+"s": 85.1
+},
+{
+"w": "Damas,",
+"s": 85.719
+},
+{
+"w": "haydadik!",
+"s": 86.427
+}
+]
+},
+{
+"id": "c3_24",
+"sec": "c3",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 88.6,
+"end": 92.5,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 88.6
+},
+{
+"w": "Damas,",
+"s": 89.881
+},
+{
+"w": "bip-bip!",
+"s": 90.907
+}
+]
+},
+{
+"id": "c3_25",
+"sec": "c3",
+"text": "Kichkina-yu, mehnatkash!",
+"start": 92.5,
+"end": 95.5,
+"words": [
+{
+"w": "Kichkina-yu,",
+"s": 92.5
+},
+{
+"w": "mehnatkash!",
+"s": 93.931
+}
+]
+},
+{
+"id": "c3_26",
+"sec": "c3",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 95.5,
+"end": 99.6,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 95.5
+},
+{
+"w": "Damas,",
+"s": 96.76
+},
+{
+"w": "bip-bip!",
+"s": 97.08
+}
+]
+},
+{
+"id": "c3_27",
+"sec": "c3",
+"text": "Hammaning do'sti Damas!",
+"start": 99.6,
+"end": 101.6,
+"words": [
+{
+"w": "Hammaning",
+"s": 99.6
+},
+{
+"w": "do'sti",
+"s": 100.35
+},
+{
+"w": "Damas!",
+"s": 100.895
+}
+]
+},
+{
+"id": "br_28",
+"sec": "br",
+"text": "Katta mashinalar kulishdi:",
+"start": 103.1,
+"end": 105.6,
+"words": [
+{
+"w": "Katta",
+"s": 103.1
+},
+{
+"w": "mashinalar",
+"s": 104.0
+},
+{
+"w": "kulishdi:",
+"s": 104.68
+}
+]
+},
+{
+"id": "br_29",
+"sec": "br",
+"text": "\"Sen juda kichkinasan!\"",
+"start": 106.6,
+"end": 109.0,
+"words": [
+{
+"w": "\"Sen",
+"s": 106.6
+},
+{
+"w": "juda",
+"s": 107.091
+},
+{
+"w": "kichkinasan!\"",
+"s": 107.581
+}
+]
+},
+{
+"id": "br_30",
+"sec": "br",
+"text": "Damas aytdi: \"Kichkinaman,",
+"start": 109.6,
+"end": 113.3,
+"words": [
+{
+"w": "Damas",
+"s": 109.6
+},
+{
+"w": "aytdi:",
+"s": 110.394
+},
+{
+"w": "\"Kichkinaman,",
+"s": 111.302
+}
+]
+},
+{
+"id": "br_31",
+"sec": "br",
+"text": "Lekin hammaga yordamchiman!\"",
+"start": 113.3,
+"end": 116.0,
+"words": [
+{
+"w": "Lekin",
+"s": 113.3
+},
+{
+"w": "hammaga",
+"s": 113.843
+},
+{
+"w": "yordamchiman!\"",
+"s": 114.542
+}
+]
+},
+{
+"id": "v5_32",
+"sec": "v5",
+"text": "Kech kirdi, oy chiqdi,",
+"start": 117.0,
+"end": 120.3,
+"words": [
+{
+"w": "Kech",
+"s": 117.0
+},
+{
+"w": "kirdi,",
+"s": 117.84
+},
+{
+"w": "oy",
+"s": 119.28
+},
+{
+"w": "chiqdi,",
+"s": 119.46
+}
+]
+},
+{
+"id": "v5_33",
+"sec": "v5",
+"text": "Charchab qoldi Damasjon.",
+"start": 121.0,
+"end": 123.0,
+"words": [
+{
+"w": "Charchab",
+"s": 121.0
+},
+{
+"w": "qoldi",
+"s": 121.657
+},
+{
+"w": "Damasjon.",
+"s": 122.117
+}
+]
+},
+{
+"id": "v5_34",
+"sec": "v5",
+"text": "Garajiga kirib oldi",
+"start": 124.8,
+"end": 127.4,
+"words": [
+{
+"w": "Garajiga",
+"s": 124.8
+},
+{
+"w": "kirib",
+"s": 126.18
+},
+{
+"w": "oldi",
+"s": 126.7
+}
+]
+},
+{
+"id": "v5_35",
+"sec": "v5",
+"text": "Xayrli tun, do'stginam!",
+"start": 128.0,
+"end": 130.0,
+"words": [
+{
+"w": "Xayrli",
+"s": 128.0
+},
+{
+"w": "tun,",
+"s": 128.545
+},
+{
+"w": "do'stginam!",
+"s": 128.954
+}
+]
+},
+{
+"id": "c4_36",
+"sec": "c4",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 131.1,
+"end": 134.5,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 131.1
+},
+{
+"w": "Damas,",
+"s": 132.217
+},
+{
+"w": "bip-bip!",
+"s": 133.111
+}
+]
+},
+{
+"id": "c4_37",
+"sec": "c4",
+"text": "Kichkina-yu, mehnatkash!",
+"start": 134.5,
+"end": 138.0,
+"words": [
+{
+"w": "Kichkina-yu,",
+"s": 134.5
+},
+{
+"w": "mehnatkash!",
+"s": 136.17
+}
+]
+},
+{
+"id": "c4_38",
+"sec": "c4",
+"text": "Bip-bip, Damas, bip-bip!",
+"start": 138.0,
+"end": 141.6,
+"words": [
+{
+"w": "Bip-bip,",
+"s": 138.0
+},
+{
+"w": "Damas,",
+"s": 139.183
+},
+{
+"w": "bip-bip!",
+"s": 140.129
+}
+]
+},
+{
+"id": "c4_39",
+"sec": "c4",
+"text": "Hammaning do'sti Damas!",
+"start": 141.6,
+"end": 144.0,
+"words": [
+{
+"w": "Hammaning",
+"s": 141.6
+},
+{
+"w": "do'sti",
+"s": 142.64
+},
+{
+"w": "Damas!",
+"s": 143.34
+}
+]
+}
+]
+}

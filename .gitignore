@@ -3,3 +3,7 @@ videos/*/audio/
 videos/*/out/
 videos/*/scenes/built.html
 videos/*/assets
+videos/damas/audio/
+videos/damas/out/
+videos/damas/assets
+videos/damas/scenes/built.html
