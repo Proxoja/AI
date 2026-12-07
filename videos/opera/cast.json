@@ -1,0 +1,63 @@
+{
+ "Hikoyachi": {
+  "voice": "m1",
+  "role": "narrator",
+  "manner": "tale",
+  "fx": "rubberband=pitch=0.97:tempo=1.25:formant=preserved,aecho=0.8:0.4:60:0.08"
+ },
+ "Oq piyoda": {
+  "voice": "m1",
+  "role": "assistant",
+  "manner": "cheerful",
+  "pace": "fast",
+  "fx": "rubberband=pitch=1.22:tempo=1.05:formant=preserved"
+ },
+ "Qora piyoda": {
+  "voice": "m1",
+  "role": "emotional",
+  "manner": "irritated",
+  "fx": "rubberband=pitch=1.1:tempo=1.05:formant=preserved,bass=g=3"
+ },
+ "Qora fil": {
+  "voice": "m1",
+  "role": "emotional",
+  "manner": "joking",
+  "fx": "rubberband=pitch=0.93:tempo=1.05:formant=preserved,aecho=0.8:0.5:40:0.15"
+ },
+ "Oq farzin": {
+  "voice": "f1",
+  "role": "emotional",
+  "manner": "angry",
+  "fx": "rubberband=pitch=0.97:tempo=1.05:formant=preserved,aecho=0.8:0.4:50:0.1"
+ },
+ "Qora farzin": {
+  "voice": "f1",
+  "role": "emotional",
+  "manner": "worried",
+  "fx": "rubberband=pitch=0.86:tempo=1.05:formant=preserved,aecho=0.8:0.6:70:0.2,bass=g=3"
+ },
+ "Oq ot": {
+  "voice": "m1",
+  "role": "operator",
+  "manner": "persuasive",
+  "fx": "rubberband=pitch=1.05:tempo=1.08:formant=preserved"
+ },
+ "Oq fil": {
+  "voice": "m1",
+  "role": "operator",
+  "manner": "brisk",
+  "fx": "rubberband=pitch=1.1:tempo=1.0:formant=preserved"
+ },
+ "Qora shoh": {
+  "voice": "m1",
+  "role": "emotional",
+  "manner": "worried",
+  "fx": "rubberband=pitch=0.84:tempo=1.05:formant=preserved,aecho=0.8:0.6:80:0.22,bass=g=4"
+ },
+ "Oq ruh": {
+  "voice": "m1",
+  "role": "operator",
+  "manner": "serious",
+  "fx": "rubberband=pitch=0.8:tempo=1.02:formant=preserved,aecho=0.8:0.5:45:0.18,bass=g=5"
+ }
+}

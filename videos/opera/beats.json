@@ -1,0 +1,396 @@
+[
+[
+"say",
+"Hikoyachi",
+null,
+"Bir ming sakkiz yuz ellik sakkizinchi yil, Parij operasi. Sahnada spektakl, lojada esa shaxmat jangi boshlanmoqda."
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Oqlarda amerikalik daho Pol Morfi. Qoralarda gersog va graf, ikkovi birgalikda."
+],
+[
+"move",
+"e2e4",
+"1. e4",
+"with"
+],
+[
+"say",
+"Oq piyoda",
+"wPe",
+"Oldinga! Markaz bizniki bo'ladi!"
+],
+[
+"move",
+"e7e5",
+"1... e5",
+"with"
+],
+[
+"say",
+"Qora piyoda",
+"bPe",
+"To'xta! Biz ham shu yerdamiz!"
+],
+[
+"move",
+"g1f3",
+"2. Ot f3",
+"with"
+],
+[
+"move",
+"d7d6",
+"2... d6",
+"with2"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Oq ot maydonga sakradi. Qoralar esa ehtiyotkor himoyani tanladi."
+],
+[
+"move",
+"d2d4",
+"3. d4",
+"with"
+],
+[
+"move",
+"c8g4",
+"3... Fil g4",
+"with2"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Morfi markazga yana bir askar yubordi. Qora fil otni nishonga oldi."
+],
+[
+"say",
+"Qora fil",
+"bBc",
+"Ha-ha! Sening otingni bog'lab qo'ydim!"
+],
+[
+"move",
+"d4e5",
+"4. d×e5",
+"with"
+],
+[
+"move",
+"g4f3",
+"4... Fil×f3",
+"with2"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Birinchi zarba! Qora fil oq otni yiqitdi."
+],
+[
+"move",
+"d1f3",
+"5. Farzin×f3",
+"with"
+],
+[
+"say",
+"Oq farzin",
+"wQ",
+"Mening otimga tegdingmi? Endi men maydondaman!"
+],
+[
+"move",
+"d6e5",
+"5... d×e5",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Qora piyoda ham qasos oldi. Kuchlar teng."
+],
+[
+"move",
+"f1c4",
+"6. Fil c4",
+"with"
+],
+[
+"move",
+"g8f6",
+"6... Ot f6",
+"with2"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Oq fil f yettiga tikildi. Qora ot himoyaga keldi."
+],
+[
+"move",
+"f3b3",
+"7. Farzin b3",
+"with"
+],
+[
+"say",
+"Oq farzin",
+"wQ",
+"Ikki tomondan hujum! f yetti ham, b yetti ham xavf ostida!"
+],
+[
+"move",
+"d8e7",
+"7... Farzin e7",
+"with"
+],
+[
+"say",
+"Qora farzin",
+"bQ",
+"Men f yettini himoya qilaman!"
+],
+[
+"move",
+"b1c3",
+"8. Ot c3",
+"with"
+],
+[
+"move",
+"c7c6",
+"8... c6",
+"with2"
+],
+[
+"move",
+"c1g5",
+"9. Fil g5",
+"with3"
+],
+[
+"move",
+"b7b5",
+"9... b5",
+"with4"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Morfi shoshilmaydi. Oq fil qora otni bog'ladi. Qoralar esa piyodalar bilan qarshi hujumga o'tdi."
+],
+[
+"move",
+"c3b5",
+"10. Ot×b5!",
+"with"
+],
+[
+"say",
+"Oq ot",
+"wNb",
+"Men qurbon bo'laman! Shohimga yo'l ochaman!"
+],
+[
+"move",
+"c6b5",
+"10... c×b5",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Ot qurbon bo'ldi. Qora shohga yo'l ochildi."
+],
+[
+"move",
+"c4b5",
+"11. Fil×b5+",
+"with"
+],
+[
+"say",
+"Oq fil",
+"wBf",
+"Shoh! Qochib qol!"
+],
+[
+"say",
+"Qora shoh",
+"bK",
+"Ot! Meni to'sib qo'y!",
+{
+"seed": 7
+}
+],
+[
+"move",
+"b8d7",
+"11... Ot bd7",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Qora ot shohni to'sdi, lekin o'zi qafasga tushdi."
+],
+[
+"move",
+"O-O-O",
+"12. 0-0-0",
+"with"
+],
+[
+"move",
+"h8d8",
+"12... Ruh d8",
+"with2"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Uzun rokirovka! Ruh d chizig'iga chiqdi. Endi hamma oq jangchilar d yettiga qaratilgan."
+],
+[
+"move",
+"d1d7",
+"13. Ruh×d7!",
+"with"
+],
+[
+"say",
+"Oq ruh",
+"wRa",
+"Ortga chekinish yo'q!"
+],
+[
+"move",
+"d8d7",
+"13... Ruh×d7",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Ruh qurbon qilindi! Ammo ikkinchi ruh darhol uning o'rnini egalladi."
+],
+[
+"move",
+"h1d1",
+"14. Ruh d1",
+"with"
+],
+[
+"move",
+"e7e6",
+"14... Farzin e6",
+"with2"
+],
+[
+"say",
+"Qora farzin",
+"bQ",
+"Farzinlarni almashamiz! Hujumni to'xtataman!"
+],
+[
+"move",
+"b5d7",
+"15. Fil×d7+",
+"with"
+],
+[
+"say",
+"Oq fil",
+"wBf",
+"Shoh! Endi qochib qutulolmaysan!",
+{
+"seed": 11
+}
+],
+[
+"move",
+"f6d7",
+"15... Ot×d7",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Fil ham qurbon bo'ldi. Endi hal qiluvchi lahza."
+],
+[
+"say",
+"Oq farzin",
+"wQ",
+"Navbat menga keldi. Shohim uchun!"
+],
+[
+"move",
+"b3b8",
+"16. Farzin b8+!!",
+"with"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Farzin ham qurbon qilindi! Qora ot uni urishga majbur."
+],
+[
+"move",
+"d7b8",
+"16... Ot×b8",
+"with"
+],
+[
+"pause",
+0.8
+],
+[
+"move",
+"d1d8",
+"17. Ruh d8#",
+"with"
+],
+[
+"say",
+"Oq ruh",
+"wRh",
+"Shoh va mat!"
+],
+[
+"say",
+"Qora shoh",
+"bK",
+"Yo'q! Bu mumkin emas!"
+],
+[
+"say",
+"Hikoyachi",
+null,
+"O'n yetti yurish. Morfi deyarli barcha jangchilarini qurbon qildi, lekin g'alaba qozondi. Bu partiya bugun ham shaxmatning eng go'zal durdonasi."
+],
+[
+"say",
+"Hikoyachi",
+null,
+"Sizningcha, qaysi qurbonlik eng kuchli bo'ldi? Izohda yozing!"
+]
+]
