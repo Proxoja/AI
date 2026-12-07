@@ -1,0 +1,12 @@
+[
+ {"id":"l01","who":"Hikoyachi","voice":"m1","role":"narrator","manner":"tale","text":"Elektroniya shahrida tong otdi. Hokim Bek Akkumulyator yo'lovchilarni ishga jo'natdi."},
+ {"id":"l02","who":"Bek Akkumulyator","voice":"m1","role":"emotional","manner":"hurried","text":"Qani, Eltoylar! Plyusga qarab, yuguring!"},
+ {"id":"l03","who":"Eltoylar","voice":"f1","role":"assistant","manner":"cheerful","pace":"fast","text":"Ura! Tezroq, tezroq, tezroq!"},
+ {"id":"l04","who":"Laylo","voice":"f1","role":"emotional","manner":"worried","text":"Voy, siz juda ko'psiz! [breath] Men chidolmayapman!"},
+ {"id":"l05","who":"Hikoyachi","voice":"m1","role":"narrator","manner":"tale","text":"Laylo bir soniyada kuyib ketdi. Chunki yo'lda bitta muhim qahramon yo'q edi."},
+ {"id":"l06","who":"Rustam aka","voice":"m1","role":"operator","manner":"serious","text":"To'xtang! Men rezistorman, yo'l nazoratchisi. Oqimni cheklayman, ortiqcha energiyani esa issiqlikka aylantiraman."},
+ {"id":"l07","who":"Hikoyachi","voice":"m1","role":"narrator","manner":"tale","text":"Uning kamaridagi rangli halqalar unvonini bildiradi. Jigarrang, qora, qizil. Ya'ni, bir kiloom."},
+ {"id":"l08","who":"Laylo","voice":"f1","role":"emotional","manner":"grateful","text":"Rahmat, Rustam aka! Endi xavfsiz porlayman!"},
+ {"id":"l09","who":"Kalta","voice":"m1","role":"emotional","manner":"angry","text":"[laugh] Men uni chetlab o'taman! Bu shahar meniki bo'ladi!"},
+ {"id":"l10","who":"Hikoyachi","voice":"m1","role":"narrator","manner":"tale","text":"Shaharni kim qutqaradi? Javobni izohga yozing!"}
+]

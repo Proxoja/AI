@@ -1,0 +1,4 @@
+videos/*/assets/
+videos/*/audio/
+videos/*/out/
+videos/*/scenes/built.html

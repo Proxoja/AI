@@ -1,0 +1,531 @@
+{
+ "duration": 65.98,
+ "lines": [
+  {
+   "id": "l01",
+   "who": "Hikoyachi",
+   "voice": "m1",
+   "role": "narrator",
+   "manner": "tale",
+   "text": "Elektroniya shahrida tong otdi. Hokim Bek Akkumulyator yo'lovchilarni ishga jo'natdi.",
+   "start": 1.6,
+   "end": 10.183,
+   "words": [
+    {
+     "w": "Elektroniya",
+     "s": 1.6,
+     "e": 2.604
+    },
+    {
+     "w": "shahrida",
+     "s": 2.696,
+     "e": 3.426
+    },
+    {
+     "w": "tong",
+     "s": 3.518,
+     "e": 3.883
+    },
+    {
+     "w": "otdi.",
+     "s": 3.974,
+     "e": 4.431
+    },
+    {
+     "w": "Hokim",
+     "s": 4.887,
+     "e": 5.344
+    },
+    {
+     "w": "Bek",
+     "s": 5.435,
+     "e": 5.709
+    },
+    {
+     "w": "Akkumulyator",
+     "s": 5.8,
+     "e": 6.896
+    },
+    {
+     "w": "yo'lovchilarni",
+     "s": 6.987,
+     "e": 8.266
+    },
+    {
+     "w": "ishga",
+     "s": 8.357,
+     "e": 8.813
+    },
+    {
+     "w": "jo'natdi.",
+     "s": 8.905,
+     "e": 9.727
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "who": "Bek Akkumulyator",
+   "voice": "m1",
+   "role": "emotional",
+   "manner": "hurried",
+   "text": "Qani, Eltoylar! Plyusga qarab, yuguring!",
+   "start": 10.683,
+   "end": 12.243,
+   "words": [
+    {
+     "w": "Qani,",
+     "s": 10.683,
+     "e": 10.83
+    },
+    {
+     "w": "Eltoylar!",
+     "s": 10.919,
+     "e": 11.184
+    },
+    {
+     "w": "Plyusga",
+     "s": 11.331,
+     "e": 11.537
+    },
+    {
+     "w": "qarab,",
+     "s": 11.566,
+     "e": 11.743
+    },
+    {
+     "w": "yuguring!",
+     "s": 11.831,
+     "e": 12.096
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "who": "Eltoylar",
+   "voice": "f1",
+   "role": "assistant",
+   "manner": "cheerful",
+   "pace": "fast",
+   "text": "Ura! Tezroq, tezroq, tezroq!",
+   "start": 12.593,
+   "end": 14.869,
+   "words": [
+    {
+     "w": "Ura!",
+     "s": 12.593,
+     "e": 12.815
+    },
+    {
+     "w": "Tezroq,",
+     "s": 13.093,
+     "e": 13.482
+    },
+    {
+     "w": "tezroq,",
+     "s": 13.648,
+     "e": 14.037
+    },
+    {
+     "w": "tezroq!",
+     "s": 14.203,
+     "e": 14.592
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "who": "Laylo",
+   "voice": "f1",
+   "role": "emotional",
+   "manner": "worried",
+   "text": "Voy, siz juda ko'psiz! [breath] Men chidolmayapman!",
+   "start": 15.769,
+   "end": 18.485,
+   "words": [
+    {
+     "w": "Voy,",
+     "s": 15.769,
+     "e": 15.974
+    },
+    {
+     "w": "siz",
+     "s": 16.128,
+     "e": 16.282
+    },
+    {
+     "w": "juda",
+     "s": 16.333,
+     "e": 16.538
+    },
+    {
+     "w": "ko'psiz!",
+     "s": 16.589,
+     "e": 16.999
+    },
+    {
+     "w": "Men",
+     "s": 17.255,
+     "e": 17.409
+    },
+    {
+     "w": "chidolmayapman!",
+     "s": 17.46,
+     "e": 18.229
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "who": "Hikoyachi",
+   "voice": "m1",
+   "role": "narrator",
+   "manner": "tale",
+   "text": "Laylo bir soniyada kuyib ketdi. Chunki yo'lda bitta muhim qahramon yo'q edi.",
+   "start": 20.085,
+   "end": 28.085,
+   "words": [
+    {
+     "w": "Laylo",
+     "s": 20.085,
+     "e": 20.556
+    },
+    {
+     "w": "bir",
+     "s": 20.65,
+     "e": 20.932
+    },
+    {
+     "w": "soniyada",
+     "s": 21.026,
+     "e": 21.779
+    },
+    {
+     "w": "kuyib",
+     "s": 21.873,
+     "e": 22.344
+    },
+    {
+     "w": "ketdi.",
+     "s": 22.438,
+     "e": 23.003
+    },
+    {
+     "w": "Chunki",
+     "s": 23.473,
+     "e": 24.038
+    },
+    {
+     "w": "yo'lda",
+     "s": 24.132,
+     "e": 24.697
+    },
+    {
+     "w": "bitta",
+     "s": 24.791,
+     "e": 25.261
+    },
+    {
+     "w": "muhim",
+     "s": 25.356,
+     "e": 25.826
+    },
+    {
+     "w": "qahramon",
+     "s": 25.92,
+     "e": 26.673
+    },
+    {
+     "w": "yo'q",
+     "s": 26.767,
+     "e": 27.144
+    },
+    {
+     "w": "edi.",
+     "s": 27.238,
+     "e": 27.614
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "who": "Rustam aka",
+   "voice": "m1",
+   "role": "operator",
+   "manner": "serious",
+   "text": "To'xtang! Men rezistorman, yo'l nazoratchisi. Oqimni cheklayman, ortiqcha energiyani esa issiqlikka aylantiraman.",
+   "start": 29.185,
+   "end": 38.898,
+   "words": [
+    {
+     "w": "To'xtang!",
+     "s": 29.185,
+     "e": 29.857
+    },
+    {
+     "w": "Men",
+     "s": 30.231,
+     "e": 30.455
+    },
+    {
+     "w": "rezistorman,",
+     "s": 30.53,
+     "e": 31.427
+    },
+    {
+     "w": "yo'l",
+     "s": 31.651,
+     "e": 31.95
+    },
+    {
+     "w": "nazoratchisi.",
+     "s": 32.024,
+     "e": 32.996
+    },
+    {
+     "w": "Oqimni",
+     "s": 33.369,
+     "e": 33.817
+    },
+    {
+     "w": "cheklayman,",
+     "s": 33.892,
+     "e": 34.714
+    },
+    {
+     "w": "ortiqcha",
+     "s": 34.938,
+     "e": 35.536
+    },
+    {
+     "w": "energiyani",
+     "s": 35.611,
+     "e": 36.358
+    },
+    {
+     "w": "esa",
+     "s": 36.433,
+     "e": 36.657
+    },
+    {
+     "w": "issiqlikka",
+     "s": 36.731,
+     "e": 37.479
+    },
+    {
+     "w": "aylantiraman.",
+     "s": 37.553,
+     "e": 38.525
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "who": "Hikoyachi",
+   "voice": "m1",
+   "role": "narrator",
+   "manner": "tale",
+   "text": "Uning kamaridagi rangli halqalar unvonini bildiradi. Jigarrang, qora, qizil. Ya'ni, bir kiloom.",
+   "start": 39.498,
+   "end": 49.72,
+   "words": [
+    {
+     "w": "Uning",
+     "s": 39.498,
+     "e": 39.947
+    },
+    {
+     "w": "kamaridagi",
+     "s": 40.036,
+     "e": 40.933
+    },
+    {
+     "w": "rangli",
+     "s": 41.023,
+     "e": 41.56
+    },
+    {
+     "w": "halqalar",
+     "s": 41.65,
+     "e": 42.367
+    },
+    {
+     "w": "unvonini",
+     "s": 42.457,
+     "e": 43.174
+    },
+    {
+     "w": "bildiradi.",
+     "s": 43.264,
+     "e": 44.161
+    },
+    {
+     "w": "Jigarrang,",
+     "s": 44.609,
+     "e": 45.506
+    },
+    {
+     "w": "qora,",
+     "s": 45.775,
+     "e": 46.223
+    },
+    {
+     "w": "qizil.",
+     "s": 46.492,
+     "e": 47.03
+    },
+    {
+     "w": "Ya'ni,",
+     "s": 47.478,
+     "e": 48.016
+    },
+    {
+     "w": "bir",
+     "s": 48.285,
+     "e": 48.554
+    },
+    {
+     "w": "kiloom.",
+     "s": 48.644,
+     "e": 49.272
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "who": "Laylo",
+   "voice": "f1",
+   "role": "emotional",
+   "manner": "grateful",
+   "text": "Rahmat, Rustam aka! Endi xavfsiz porlayman!",
+   "start": 50.52,
+   "end": 53.31,
+   "words": [
+    {
+     "w": "Rahmat,",
+     "s": 50.52,
+     "e": 50.882
+    },
+    {
+     "w": "Rustam",
+     "s": 51.037,
+     "e": 51.347
+    },
+    {
+     "w": "aka!",
+     "s": 51.398,
+     "e": 51.605
+    },
+    {
+     "w": "Endi",
+     "s": 51.863,
+     "e": 52.07
+    },
+    {
+     "w": "xavfsiz",
+     "s": 52.121,
+     "e": 52.483
+    },
+    {
+     "w": "porlayman!",
+     "s": 52.535,
+     "e": 53.051
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "who": "Kalta",
+   "voice": "m1",
+   "role": "emotional",
+   "manner": "angry",
+   "text": "[laugh] Men uni chetlab o'taman! Bu shahar meniki bo'ladi!",
+   "start": 54.71,
+   "end": 58.587,
+   "words": [
+    {
+     "w": "Men",
+     "s": 54.71,
+     "e": 54.907
+    },
+    {
+     "w": "uni",
+     "s": 54.973,
+     "e": 55.17
+    },
+    {
+     "w": "chetlab",
+     "s": 55.235,
+     "e": 55.696
+    },
+    {
+     "w": "o'taman!",
+     "s": 55.761,
+     "e": 56.287
+    },
+    {
+     "w": "Bu",
+     "s": 56.616,
+     "e": 56.747
+    },
+    {
+     "w": "shahar",
+     "s": 56.813,
+     "e": 57.207
+    },
+    {
+     "w": "meniki",
+     "s": 57.273,
+     "e": 57.667
+    },
+    {
+     "w": "bo'ladi!",
+     "s": 57.733,
+     "e": 58.259
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "who": "Hikoyachi",
+   "voice": "m1",
+   "role": "narrator",
+   "manner": "tale",
+   "text": "Shaharni kim qutqaradi? Javobni izohga yozing!",
+   "start": 59.487,
+   "end": 63.779,
+   "words": [
+    {
+     "w": "Shaharni",
+     "s": 59.487,
+     "e": 60.112
+    },
+    {
+     "w": "kim",
+     "s": 60.19,
+     "e": 60.424
+    },
+    {
+     "w": "qutqaradi?",
+     "s": 60.502,
+     "e": 61.282
+    },
+    {
+     "w": "Javobni",
+     "s": 61.672,
+     "e": 62.219
+    },
+    {
+     "w": "izohga",
+     "s": 62.297,
+     "e": 62.765
+    },
+    {
+     "w": "yozing!",
+     "s": 62.843,
+     "e": 63.389
+    }
+   ]
+  }
+ ]
+}
