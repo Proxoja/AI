@@ -41,6 +41,10 @@ PHRASES = {
 }
 
 
+# TTS talaffuzi noto'g'ri bo'lgan so'zlar uchun maxsus yozilish (ekranda asl so'z ko'rsatiladi)
+SAY = {"wild_lion": "Лэв."}
+
+
 class Upscaler:
     def __init__(self, path):
         import onnxruntime as ort
@@ -124,6 +128,7 @@ def main():
     ap.add_argument("--voice", required=True)
     ap.add_argument("--skip-audio", action="store_true")
     ap.add_argument("--skip-images", action="store_true")
+    ap.add_argument("--only", nargs="*", help="faqat shu ovoz kalitlarini qayta yaratish")
     a = ap.parse_args()
     os.makedirs(IMG, exist_ok=True)
     os.makedirs(AUD, exist_ok=True)
@@ -146,7 +151,7 @@ def main():
             if up:
                 save(recolor_balloon(big(BALLOON), src) if src.startswith("#") else big(src), key)
                 print("img", key, flush=True)
-            speech[key] = name + "."
+            speech[key] = SAY.get(key, name + ".")
             entries.append({"id": key, "name": name})
         catalog.append({"id": cid, "title": title, "color": bg, "items": entries})
 
@@ -160,6 +165,8 @@ def main():
     if not a.skip_audio:
         with tempfile.TemporaryDirectory() as tmp:
             for key, text in speech.items():
+                if a.only and key not in a.only:
+                    continue
                 tts(text, os.path.join(AUD, key + ".ogg"), a.voice, tmp)
                 print("audio", key, text, flush=True)
     print("done:", sum(len(c["items"]) for c in catalog), "items")

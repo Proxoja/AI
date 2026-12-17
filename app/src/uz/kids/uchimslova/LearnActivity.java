@@ -408,7 +408,7 @@ public class LearnActivity extends Activity {
             addBtn(btns, again, 84);
             addBtn(btns, home, 84);
             box.addView(btns);
-            FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER);
+            FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(Ui.dp(this, 310), -2, Gravity.CENTER);
             ov.addView(box, lp);
             finishOverlay = ov;
             root.addView(ov, root.indexOfChild(confetti), new FrameLayout.LayoutParams(-1, -1));
