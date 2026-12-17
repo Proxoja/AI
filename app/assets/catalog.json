@@ -1,0 +1,253 @@
+[
+ {
+  "id": "pets",
+  "title": "Домашние животные",
+  "color": "#FFB74D",
+  "items": [
+   {
+    "id": "pets_cat",
+    "name": "Кошка"
+   },
+   {
+    "id": "pets_dog",
+    "name": "Собака"
+   },
+   {
+    "id": "pets_cow",
+    "name": "Корова"
+   },
+   {
+    "id": "pets_horse",
+    "name": "Лошадь"
+   },
+   {
+    "id": "pets_pig",
+    "name": "Свинья"
+   },
+   {
+    "id": "pets_sheep",
+    "name": "Овца"
+   },
+   {
+    "id": "pets_goat",
+    "name": "Коза"
+   },
+   {
+    "id": "pets_rooster",
+    "name": "Петух"
+   },
+   {
+    "id": "pets_duck",
+    "name": "Утка"
+   },
+   {
+    "id": "pets_rabbit",
+    "name": "Кролик"
+   }
+  ]
+ },
+ {
+  "id": "wild",
+  "title": "Дикие животные",
+  "color": "#81C784",
+  "items": [
+   {
+    "id": "wild_lion",
+    "name": "Лев"
+   },
+   {
+    "id": "wild_tiger",
+    "name": "Тигр"
+   },
+   {
+    "id": "wild_elephant",
+    "name": "Слон"
+   },
+   {
+    "id": "wild_giraffe",
+    "name": "Жираф"
+   },
+   {
+    "id": "wild_monkey",
+    "name": "Обезьяна"
+   },
+   {
+    "id": "wild_bear",
+    "name": "Медведь"
+   },
+   {
+    "id": "wild_wolf",
+    "name": "Волк"
+   },
+   {
+    "id": "wild_fox",
+    "name": "Лиса"
+   },
+   {
+    "id": "wild_zebra",
+    "name": "Зебра"
+   },
+   {
+    "id": "wild_hippo",
+    "name": "Бегемот"
+   },
+   {
+    "id": "wild_crocodile",
+    "name": "Крокодил"
+   },
+   {
+    "id": "wild_hedgehog",
+    "name": "Ёжик"
+   }
+  ]
+ },
+ {
+  "id": "kitchen",
+  "title": "Кухня",
+  "color": "#64B5F6",
+  "items": [
+   {
+    "id": "kitchen_cup",
+    "name": "Чашка"
+   },
+   {
+    "id": "kitchen_spoon",
+    "name": "Ложка"
+   },
+   {
+    "id": "kitchen_teapot",
+    "name": "Чайник"
+   },
+   {
+    "id": "kitchen_pot",
+    "name": "Кастрюля"
+   },
+   {
+    "id": "kitchen_pan",
+    "name": "Сковородка"
+   },
+   {
+    "id": "kitchen_plate",
+    "name": "Тарелка"
+   },
+   {
+    "id": "kitchen_glass",
+    "name": "Стакан"
+   },
+   {
+    "id": "kitchen_bowl",
+    "name": "Миска"
+   },
+   {
+    "id": "kitchen_bottle",
+    "name": "Бутылочка"
+   }
+  ]
+ },
+ {
+  "id": "colors",
+  "title": "Цвета",
+  "color": "#F06292",
+  "items": [
+   {
+    "id": "colors_red",
+    "name": "Красный"
+   },
+   {
+    "id": "colors_orange",
+    "name": "Оранжевый"
+   },
+   {
+    "id": "colors_yellow",
+    "name": "Жёлтый"
+   },
+   {
+    "id": "colors_green",
+    "name": "Зелёный"
+   },
+   {
+    "id": "colors_lightblue",
+    "name": "Голубой"
+   },
+   {
+    "id": "colors_blue",
+    "name": "Синий"
+   },
+   {
+    "id": "colors_purple",
+    "name": "Фиолетовый"
+   },
+   {
+    "id": "colors_pink",
+    "name": "Розовый"
+   },
+   {
+    "id": "colors_brown",
+    "name": "Коричневый"
+   },
+   {
+    "id": "colors_black",
+    "name": "Чёрный"
+   },
+   {
+    "id": "colors_white",
+    "name": "Белый"
+   }
+  ]
+ },
+ {
+  "id": "things",
+  "title": "Предметы",
+  "color": "#BA68C8",
+  "items": [
+   {
+    "id": "things_ball",
+    "name": "Мяч"
+   },
+   {
+    "id": "things_car",
+    "name": "Машина"
+   },
+   {
+    "id": "things_teddy",
+    "name": "Мишка"
+   },
+   {
+    "id": "things_book",
+    "name": "Книга"
+   },
+   {
+    "id": "things_clock",
+    "name": "Часы"
+   },
+   {
+    "id": "things_umbrella",
+    "name": "Зонтик"
+   },
+   {
+    "id": "things_key",
+    "name": "Ключ"
+   },
+   {
+    "id": "things_chair",
+    "name": "Стул"
+   },
+   {
+    "id": "things_bed",
+    "name": "Кровать"
+   },
+   {
+    "id": "things_phone",
+    "name": "Телефон"
+   },
+   {
+    "id": "things_balloon",
+    "name": "Шарик"
+   },
+   {
+    "id": "things_bicycle",
+    "name": "Велосипед"
+   }
+  ]
+ }
+]
